@@ -1,3 +1,14 @@
+---
+title: Food Ingredient Nutrition Scanner
+emoji: 🚀
+colorFrom: pink
+colorTo: gray
+sdk: static
+pinned: false
+license: mit
+short_description: 'AI-powered food ingredient & nutrition scanner '
+---
+
 <div align="center">
 
 # 🥗 NutriScan AI
